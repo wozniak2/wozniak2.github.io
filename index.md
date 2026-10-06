@@ -14,6 +14,10 @@ Poznan, Poland
 - **labor economics:** migration at regional and local level, matching on the labor market, policy analysis
 
 ## Publications:
+- **Wozniak, M.**, Filomena, G., (2026). Towards a Validation Taxonomy for Agent-Based Models of Pedestrian Movement in Cities. In 17th International Conference on Spatial Information Theory. Leibniz International Proceedings in Informatics (LIPIcs), Volume 393, pp. 35:1-35:10, Schloss Dagstuhl – Leibniz-Zentrum für Informatik
+
+  [[PDF](https://doi.org/10.4230/LIPIcs.COSIT.2026.35)] [[Code](https://doi.org/10.4230/LIPIcs.COSIT.2026.35)] [[Project](https://doi.org/10.4230/LIPIcs.COSIT.2026.35)]
+
 - **Wozniak, M.**, Filomena, G., (2026). Beyond urban form: Introducing dynamic factors in agent-based simulations of pedestrian movement, Computers, Environment and Urban Systems, Volume 128, 102439, https://doi.org/10.1016/j.compenvurbsys.2026.102439.
 
   [[PDF](https://doi.org/10.1016/j.compenvurbsys.2026.102439)] [[Code](https://github.com/wozniak2/Dynamic_Factors_Pedestrian_Model)] [[Project](https://github.com/wozniak2/Dynamic_Factors_Pedestrian_Model)]
